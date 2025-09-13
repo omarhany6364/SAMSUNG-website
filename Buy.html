@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMSUNG|BUY</title>
+    <link rel="stylesheet" href="Buy.CSS">
+    <link rel="icon" href="SAMSUNG Icon.png">
+</head>
+<body>
+      <form class="payment-container">
+        <h2>Choose your payment method</h2>
+        <div class="payment-options">
+            <label class="payment-option-card">
+                <input type="radio" name="paymentMethod" value="card" checked>
+                <div class="card-content">
+                    <img src="Visa.jpg" alt="Visa Icon"> <span>visa</span>
+                </div>
+            </label>
+
+            <label class="payment-option-card">
+                <input type="radio" name="paymentMethod">
+                <div class="card-content">
+                    <img src="mastercard-logo.png" alt="MsterCard"><span>MasterCard</span>
+                </div>
+            </label>
+
+            <label class="payment-option-card">
+                <input type="radio" name="paymentMethod">
+                <div class="card-content">
+                    <img src="Paypal.jpg" alt="paypal logo"> <span>paypal</span>
+                </div>
+            </label>
+        </div>
+
+        <div id="paymentDetails" class="payment-details">
+            <div id="cardDetails" class="payment-method-details">
+                <h3>Card Details</h3>
+                <input type="text" placeholder="Card number"            required>
+                <input type="text" placeholder="Card name Holder"       required>
+                <input type="text" placeholder="Expiration Date(MM/YY)" required>
+                <input type="password" placeholder="CVV"                required>
+            </div>
+
+            <div id="achDetails" class="payment-method-details" style="display: none;">
+                <h3>Details </h3>
+                <input type="text" placeholder="Name of Bank ">
+                <input type="text" placeholder="number of Account">
+                <input type="text" placeholder="Routing number">
+            </div>
+
+            <div id="sepaDetails" class="payment-method-details" style="display: none;">
+                <h3>MasterCard details</h3>
+                <input type="text" placeholder="IBAN" required>
+                <input type="text" placeholder="BIC/SWIFT" required>
+            </div>
+        </div>
+            <button type="submit">Buy</button>
+       
+    </form>
+
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
